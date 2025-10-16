@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temp files
+*.tmp
+temp/
+
+# Educational/Documentation files (not for production)
+JWT_AND_MIDDLEWARE_EXPLAINED.md
+CHANGES_SUMMARY.md
+START_HERE.md
+QUICKSTART.md
+ARCHITECTURE.md
+PROJECT_FILES.md
+EXPRESS_VS_NESTJS.md
+TESTING_GUIDE.md
+api-examples.http
+
